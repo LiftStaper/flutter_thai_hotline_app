@@ -16,7 +16,7 @@ class HomeUI extends StatefulWidget {
 
 class _HomeUIState extends State<HomeUI> {
   //สร้างตัวแปรเก็บ index ของรายการที่เลือก
-  int _currentIndex = 1;
+  int _currentIndex = 0;
 
   //สร้างตัวแปรแบบ List คือ ตัวแปร 1 ตัวเก็บได้มากกว่า 1 ข้อมูลเหมือน Array
   List subViewShow = [
